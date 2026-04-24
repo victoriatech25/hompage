@@ -1,5 +1,6 @@
 // app/page.tsx
 import React from 'react';
+import Link from "next/link";
 
 export default function HomePage() {
   return (
@@ -23,16 +24,12 @@ export default function HomePage() {
           당신의 아이디어를 현실로 만듭니다.
         </p>
 
-        <div className="mt-12 text-gray-500 text-sm">
-          <a
-              href="https://vercel.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:underline text-blue-400"
-          >
-            Powered by Vercel
-          </a>
-        </div>
+          <div className="mt-12 text-gray-500 text-sm flex items-center gap-4">
+
+              <Link href="/privacy" className="hover:underline text-blue-400">
+                  개인정보 이용 방침
+              </Link>
+          </div>
       </div>
   );
 }
